@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estilo Livre Barber Shop</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+</head>
+<body>
+    <header class="sec sec__home pt-4 bg-secondary">
+        <img class="mx-auto d-block rounded-pill" src="https://placehold.co/400x200?text=Estilo+Livre\nBarber+Shop">
+        <ul class="nav justify-content-center py-2">
+            <li class="nav-item">
+                <a class="nav-link text-light" href=".sec__home">Home</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link text-light" href="#">Sobre nós</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link text-light" href="#">Serviços</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link text-light" href="#">Depoimentos</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link text-light" href="#">Contato</a>
+            </li>
+        </ul>
+    </header>
+    <main>
+        <section class="sec sec__sobre-nos text-center w-100 py-3 row justify-content-center">
+            <h1>Sobre nós:</h1>
+            <p class="col-5">Somos uma equipe especializada em cortes de cabelos e barbas com foco no público masculino adulto. Somos uma empresa jovem e focada no contato com o público e aderência de novos e antigos clientes.</p>
+        </section>
+        <section class="sec sec__servicos text-center w-100 px-5 row justify-content-evenly">
+            <h1 class="pb-3">Nossos serviços:</h1>
+            <div class="card col-3" style="width: 18rem;">
+                <img src="https://placehold.co/200x200" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <p class="card-text">Cortes de cabelo</p>
+                </div>
+            </div>
+            <div class="card col-3" style="width: 18rem;">
+                <img src="https://placehold.co/200x200" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <p class="card-text">Estilização de barbas</p>
+                </div>
+            </div>
+            <div class="card col-3" style="width: 18rem;">
+                <img src="https://placehold.co/200x200" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <p class="card-text">Estilização de sombrancelhas</p>
+                </div>
+            </div>
+            <div class="card col-3" style="width: 18rem;">
+                <img src="https://placehold.co/200x200" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <p class="card-text">Pub aberto durante horário de atendimento</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="sec sec__depoimentos py-5">
+            <div id="carouselExampleCaptions" class="carousel slide">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="https://placehold.co/400x200" class="d-block w-100" alt="">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Renato</h5>
+                            <p>Muito bom atendimento, voltarei lá sempre</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://placehold.co/400x200" class="d-block w-100" alt="">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Renan</h5>
+                            <p>Ótimos profissionais, espero voltar lá com mais frequência</p>
+                        </div>
+                    </div>
+                        <div class="carousel-item">
+                        <img src="https://placehold.co/400x200" class="d-block w-100" alt="">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Raul</h5>
+                            <p>O papo e o café estavam ótimos, adoro passar lá nem que seja apenas para ficar papeando</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </section>
+        <section class="sec sec__contato container text-center">
+            <div class="mb-3 col align-self-center">
+                <label for="exampleFormControlTextarea1" class="form-label">Insira seu nome:</label>
+                <textarea class="form-control"></textarea>
+            </div>
+            <div class="mb-3 col align-self-center">
+                <label for="exampleFormControlInput1" class="form-label">Insira seu e-mail:</label>
+                <input type="email" class="form-control" placeholder="name@example.com">
+            </div>
+            <div class="mb-3 col align-self-center">
+                <label for="exampleFormControlTextarea1" class="form-label">Nos escreva sua mensagem!</label>
+                <textarea class="form-control" rows="3"></textarea>
+            </div>
+            <button class="w-25 btn btn-success mb-3">Enviar!</button>
+        </section>
+        
+    </main>
+</body>
+</html>
